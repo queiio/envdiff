@@ -1,0 +1,34 @@
+{
+  "name": "envdiff",
+  "version": "0.1.0",
+  "description": "Compare an .env file against an .env.example template and report what's missing, empty, or extra.",
+  "type": "module",
+  "bin": {
+    "envdiff": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x dist/index.js",
+    "dev": "node --import tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "env",
+    "dotenv",
+    "cli",
+    "config",
+    "validation"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.5.0"
+  }
+}
